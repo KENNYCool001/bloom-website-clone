@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+}
+.arrow-down-icon{
+    width: 10px;
+}
+.nav-icon{
+    width: 20px;
+}
+
+.list-menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-align: center;
+}
+
+.nav-link{
+    
+}

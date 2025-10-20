@@ -1,0 +1,148 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+.arrow-down-icon{
+    width: 10px;
+}
+.nav-icon{
+    width: 20px;
+}
+
+.list-menu{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-align: center;
+}
+
+.nav-link{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #000;
+    font-size: 14px;
+    padding: 7px 0;
+ 
+}
+.nav-link-pro{
+   
+    text-transform: uppercase;
+    color: #000;
+    font-size: 14px;
+}
+.nav-icon-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.banner-section{
+    height: 900px;
+    background-image: url(/images1/slider-image2.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.banner-content{
+    width: 70%;
+    background-color: rgba(227, 227, 227, 0.5);
+    margin: auto;
+    padding: 80px;
+    text-align: center;
+}
+.banner-title{
+   font-size: 15px;
+   font-weight: lighter;
+   margin-bottom: 10px;
+   font-weight: lighter;
+}
+.banner-text1{
+font-size: 60px;
+font-weight: 200;
+margin-bottom: 20px;
+}
+.banner-text2{
+text-transform: uppercase;
+font-size: 13px;
+margin-bottom: 40px;
+}
+.banner-btn{
+background-color: #000;
+color: #fff;
+padding: 15px 35px;
+border: none;
+text-transform: uppercase;
+font-weight: bolder;
+}
+
+.section2{
+    width: 80%;
+    margin: auto;
+}
+.section2-title{
+    padding: 80p 0;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: lighter;
+    font-size: 35px;
+}
+.section2-boxes{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+
+}
+.section2-card{
+    width: calc(33.3% - 20px);
+    padding: 20px;
+    box-shadow: 2px 2px 2px rgba(234, 234, 234, 0.5);
+    
+}
+.section2-card img{
+  width: 100%;
+
+}
+.section2-card h4{
+  color: rgb(87, 87, 87);
+  font-weight: lighter;
+  text-transform: uppercase;
+  font-size: 13px;
+  margin: 15px 0;
+
+}
+.section2-card p{
+ font-size: 30px;
+ margin-bottom: 15px;
+
+}
+.section2-card span{
+ text-transform: uppercase;
+ font-size: 12px;
+ color: rgb(103, 103, 103);
+
+}
+.section2-link{
+    text-align: center;
+    margin: 50px 0;
+
+}
+.section2-link a{
+    padding: 12px 30px;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: #6;
+
+
+}
